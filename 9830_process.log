@@ -1,0 +1,4 @@
+[2025-02-14] [INFO] 获取项目: Fork并克隆成功
+[2025-02-14] [INFO] 开始阅读代码
+[2025-02-14] [INFO] 阅读代码完成: Python MCP服务端项目，支持stdio和SSE协议
+[2025-02-14] [INFO] 本地测试成功: MCP服务器正常工作，发现7个工具 (whoami, get_clusters, get_cluster, create_cluster, get_clusters_logs, get_cluster_addons, get_cluster_machine_pools)

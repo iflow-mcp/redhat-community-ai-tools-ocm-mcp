@@ -1,0 +1,20 @@
+[project]
+name = "iflow-mcp_redhat-community-ai-tools-ocm-mcp"
+version = "0.1.0"
+description = "MCP server for Red Hat OpenShift Cluster Manager"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "httpx==0.28.1",
+    "mcp==1.10.1",
+]
+
+[project.scripts]
+ocm-mcp = "ocm_mcp_server:main"
+
+[tool.setuptools]
+py-modules = ["ocm_mcp_server"]
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"

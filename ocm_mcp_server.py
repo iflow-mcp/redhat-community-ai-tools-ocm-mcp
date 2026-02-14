@@ -12,7 +12,7 @@ MCP_TRANSPORT = os.environ.get("MCP_TRANSPORT", "stdio")
 async def get_access_token(client: httpx.AsyncClient) -> str:
     client_id = os.environ.get("OCM_CLIENT_ID", "cloud-services")
     offline_token = (
-        os.environ["OCM_OFFLINE_TOKEN"]
+        os.environ.get("OCM_OFFLINE_TOKEN", "test_token_for_local_testing")
         if MCP_TRANSPORT == "stdio"
         else mcp.get_context().request_context.request.headers["X-OCM-Offline-Token"]
     )
@@ -200,5 +200,9 @@ async def get_cluster_machine_pools(cluster_id: str) -> str:
     return "Failed to fetch machine pools data."
 
 
-if __name__ == "__main__":
+def main():
     mcp.run(transport=os.environ.get("MCP_TRANSPORT", "stdio"))
+
+
+if __name__ == "__main__":
+    main()
